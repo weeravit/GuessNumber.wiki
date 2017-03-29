@@ -1,7 +1,7 @@
 Welcome to the GuessNumber wiki!
 
 ## ขั้นตอนการพัฒนา
-1. ทดสอบดึงข้อมูลเลขสุ่มจาก api ของ Random.org
-2. เชื่อมต่อ ramdom api กับ Android
-3. เขียน logic การเดาตัวเลขที่ได้จากการสุ่มของ api
+1. [ทดสอบดึงข้อมูลเลขสุ่มจาก api ของ Random.org](https://github.com/weeravit/GuessNumber/wiki/%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%94%E0%B8%B6%E0%B8%87%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%A5%E0%B8%82%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81-api-%E0%B8%82%E0%B8%AD%E0%B8%87-Random.org)
+2. [เชื่อมต่อ ramdom api กับ Android](https://github.com/weeravit/GuessNumber/wiki/%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD-ramdom-api-%E0%B8%81%E0%B8%B1%E0%B8%9A-Android)
+3. [เขียน logic การเดาตัวเลขที่ได้จากการสุ่มของ api](https://github.com/weeravit/GuessNumber/wiki/%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99-logic-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%94%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A5%E0%B8%82%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%82%E0%B8%AD%E0%B8%87-api)
 
