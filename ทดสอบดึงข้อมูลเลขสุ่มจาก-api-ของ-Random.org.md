@@ -52,4 +52,4 @@
 
 เรียบร้อยครับสำหรับบทความนี้ ขอบคุณครับ
 
-### [Next to เชื่อมต่อ ramdom api กับ Android](https://github.com/weeravit/GuessNumber/wiki/%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD-ramdom-api-%E0%B8%81%E0%B8%B1%E0%B8%9A-Android)
+### [บทความถัดไป -> เชื่อมต่อ ramdom api กับ Android](https://github.com/weeravit/GuessNumber/wiki/%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD-ramdom-api-%E0%B8%81%E0%B8%B1%E0%B8%9A-Android)
