@@ -12,7 +12,8 @@
 * Header = Content-Type: application/json-rpc
 * Method = POST
 * Body = 
-`{
+```json
+{
     "jsonrpc": "2.0",
     "method": "generateIntegers",
     "params": {
@@ -23,11 +24,13 @@
         "replacement": true
     },
     "id": 42
-}`
+}
+```
 
 ### หลังจากลองทดสอบยิงดู จะได้ผลลัพท์ประมาณนี้
 
-`{
+```json
+{
     "jsonrpc": "2.0",
     "result": {
         "random": {
@@ -42,7 +45,8 @@
         "advisoryDelay": 40
     },
     "id": 42
-}`
+}
+```
 
 **เลขสุ่มที่เป็นผลลัพท์เอาจาก result->random->data**
 
